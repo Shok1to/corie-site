@@ -60,6 +60,16 @@ export function getPosts(): Post[] {
   return [
     loadPost(
       {
+        slug: 'feeling-the-squeeze-take-back-control-of-your-finances',
+        title: 'Feeling the Squeeze? How Canadians Can Take Back Control of Their Finances',
+        description:
+          'Rising living costs are the number one personal finance worry in Canada. Where the pressure is coming from, why it is so hard to talk about, and six practical steps to feel more in control.',
+        date: '2026-12-01',
+      },
+      'feeling-the-squeeze.html',
+    ),
+    loadPost(
+      {
         slug: 'building-wealth-is-only-half-the-plan',
         title: 'Building Wealth Is Only Half the Plan: Why Protecting It Comes First',
         description:
