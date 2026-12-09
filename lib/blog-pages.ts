@@ -260,7 +260,7 @@ export function renderPost(post: Post): string {
   const tocLinks = post.headings
     .map(
       (h, i) =>
-        `<li><a href="#${h.id}" data-toc="${h.id}" class="toc-link block border-l-2 border-transparent py-2 pl-4 text-stone hover:text-forest transition-colors">${i + 1}. ${esc(h.text)}</a></li>`,
+        `<li><a href="#${h.id}" data-toc="${h.id}" class="toc-link block border-l-2 border-transparent py-2 pl-4 text-stone hover:text-forest transition-colors">${i + 1}. ${esc(h.text.replace(/^\d+\.\s*/, ''))}</a></li>`,
     )
     .join('');
   const aiMobile = readWithAI(post, url, 'm');
@@ -294,7 +294,7 @@ export function renderPost(post: Post): string {
                 <ul class="mt-2 text-sm">${post.headings
                   .map(
                     (h, i) =>
-                      `<li><a href="#${h.id}" class="block py-1 text-stone hover:text-forest transition-colors">${i + 1}. ${esc(h.text)}</a></li>`,
+                      `<li><a href="#${h.id}" class="block py-1 text-stone hover:text-forest transition-colors">${i + 1}. ${esc(h.text.replace(/^\d+\.\s*/, ''))}</a></li>`,
                   )
                   .join('')}</ul>
               </nav>

@@ -60,6 +60,16 @@ export function getPosts(): Post[] {
   return [
     loadPost(
       {
+        slug: 'your-2026-financial-reset',
+        title: 'Your 2026 Financial Reset: What Changed, Where You Stand, and What to Do Next',
+        description:
+          'A judgment-free year-end check-in: what changed for Canadians in 2026, where you actually stand, and the deadlines to watch before and just after December 31.',
+        date: '2026-12-09',
+      },
+      'your-2026-financial-reset.html',
+    ),
+    loadPost(
+      {
         slug: 'feeling-the-squeeze-take-back-control-of-your-finances',
         title: 'Feeling the Squeeze? How Canadians Can Take Back Control of Their Finances',
         description:
